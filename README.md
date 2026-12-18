@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Material 3 Expressive Taskbar Pill, Desktop Widget, Live RF Monitor, Device Controller &amp; Smart Band/PCI/EARFCN Optimizer for 5G/4G CPE Modems</strong><br/>
-  Created by <strong>Sina Hardani (سینا حردانی)</strong> · <a href="mailto:sina.hardani1991@gmail.com">sina.hardani1991@gmail.com</a>
+  Created by <strong>Sina Hardani </strong> · <a href="mailto:sina.hardani1991@gmail.com">sina.hardani1991@gmail.com</a>
 </p>
 
 Built natively with **C# / WPF on .NET 8** with **zero external NuGet dependencies**, a unified **Material 3 Expressive** design language (Dark / Light / Auto Windows theme sync, adjustable **Opacity** &amp; live **Background Blur**), a fully customizable **Windows 11 Taskbar Pill**, and bilingual **English (LTR — Inter)** &amp; **Persian (RTL — Vazirmatn)** embedded typography.

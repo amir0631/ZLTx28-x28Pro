@@ -1,0 +1,195 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Typography (Persian: embedded Vazirmatn with Inter fallback) -->
+    <FontFamily x:Key="AppFontFamily">pack://application:,,,/Assets/Fonts/#Vazirmatn, pack://application:,,,/Assets/Fonts/#Inter, Segoe UI</FontFamily>
+
+    <!-- App & Header -->
+    <sys:String x:Key="Str.AppTitle">CellPilot</sys:String>
+    <sys:String x:Key="Str.Connecting">در حال اتصال...</sys:String>
+    <sys:String x:Key="Str.Online">متصل</sys:String>
+    <sys:String x:Key="Str.Offline">قطع</sys:String>
+    <sys:String x:Key="Str.SessionConflict">پنل وب باز است</sys:String>
+    <sys:String x:Key="Str.Paused">متوقف</sys:String>
+
+    <!-- Setup Dialog -->
+    <sys:String x:Key="Str.SetupTitle">اتصال به مودم</sys:String>
+    <sys:String x:Key="Str.SetupSubtitle">مدل مودم را انتخاب کرده و آدرس IP، نام کاربری و رمز پنل آن را وارد کنید.</sys:String>
+    <sys:String x:Key="Str.ModemProvider">مدل / درایور مودم</sys:String>
+    <sys:String x:Key="Str.ModemIp">آدرس IP مودم</sys:String>
+    <sys:String x:Key="Str.Username">نام کاربری</sys:String>
+    <sys:String x:Key="Str.Password">رمز عبور</sys:String>
+    <sys:String x:Key="Str.TestConnection">تست اتصال</sys:String>
+    <sys:String x:Key="Str.SaveAndConnect">ذخیره و اتصال</sys:String>
+    <sys:String x:Key="Str.Cancel">انصراف</sys:String>
+    <sys:String x:Key="Str.Testing">در حال تست اتصال...</sys:String>
+    <sys:String x:Key="Str.ConnectedDetected">اتصال برقرار شد! مدل شناسایی‌شده:</sys:String>
+
+    <!-- Compact Card -->
+    <sys:String x:Key="Str.Download">دانلود</sys:String>
+    <sys:String x:Key="Str.Upload">آپلود</sys:String>
+    <sys:String x:Key="Str.Ping">پینگ</sys:String>
+    <sys:String x:Key="Str.Signal">سیگنال</sys:String>
+    <sys:String x:Key="Str.Devices">دستگاه‌ها</sys:String>
+    <sys:String x:Key="Str.Sms">پیامک</sys:String>
+    <sys:String x:Key="Str.Temp">دما</sys:String>
+    <sys:String x:Key="Str.Monthly">ماهانه</sys:String>
+    <sys:String x:Key="Str.ActiveProfile">پروفایل</sys:String>
+    <sys:String x:Key="Str.ApplyingProfile">در حال اعمال پروفایل روی مودم...</sys:String>
+    <sys:String x:Key="Str.ProfileApplied">پروفایل روی مودم اعمال شد!</sys:String>
+
+    <!-- Tooltips -->
+    <sys:String x:Key="Str.TipPin">همیشه روی پنجره‌ها</sys:String>
+    <sys:String x:Key="Str.TipRefresh">بروزرسانی فوری</sys:String>
+    <sys:String x:Key="Str.TipExpand">باز / بسته کردن جزئیات</sys:String>
+    <sys:String x:Key="Str.TipMinimizeTray">مخفی کردن در کنار ساعت</sys:String>
+    <sys:String x:Key="Str.TipMiniMode">حالت کپسول مینی (Dynamic Island)</sys:String>
+    <sys:String x:Key="Str.TipTaskbarMode">حالت نوار وظیفه (Taskbar Pill)</sys:String>
+    <sys:String x:Key="Str.TaskbarMode">نمایش کپسول در نوار Taskbar (سمت چپ)</sys:String>
+    <sys:String x:Key="Str.TipLockCompact">قفل کردن نمای کارت (جلوگیری از جمع شدن خودکار)</sys:String>
+    <sys:String x:Key="Str.TipCopyIp">برای کپی کردن IP کلیک کنید</sys:String>
+    <sys:String x:Key="Str.TipOptimize">کشف خودکار بهترین باندها و PCI</sys:String>
+
+    <!-- Tabs -->
+    <sys:String x:Key="Str.TabProfiles">پروفایل</sys:String>
+    <sys:String x:Key="Str.TabSignal">سیگنال</sys:String>
+    <sys:String x:Key="Str.TabTraffic">ترافیک</sys:String>
+    <sys:String x:Key="Str.TabDevices">دستگاه‌ها</sys:String>
+    <sys:String x:Key="Str.TabSms">پیامک</sys:String>
+    <sys:String x:Key="Str.TabSystem">سیستم</sys:String>
+    <sys:String x:Key="Str.TabSettings">تنظیمات</sys:String>
+
+    <!-- Profiles & Optimizer Tab -->
+    <sys:String x:Key="Str.SecSavedProfiles">پروفایل‌های ذخیره‌شده</sys:String>
+    <sys:String x:Key="Str.SecCreateProfile">ذخیره وضعیت فعلی / ساخت پروفایل دستی</sys:String>
+    <sys:String x:Key="Str.SecObserved">بهترین ترکیب‌های ثبت‌شده (یادگیری غیرفعال)</sys:String>
+    <sys:String x:Key="Str.BtnAutoOptimize">✨ کشف خودکار بهترین باند و PCI</sys:String>
+    <sys:String x:Key="Str.BtnSaveCurrent">💾 ذخیره وضعیت فعلی مودم</sys:String>
+    <sys:String x:Key="Str.BtnSaveCustom">ذخیره پروفایل دستی</sys:String>
+    <sys:String x:Key="Str.BtnApply">اعمال</sys:String>
+    <sys:String x:Key="Str.BtnSave">ذخیره</sys:String>
+    <sys:String x:Key="Str.BtnSaveApply">ذخیره و اعمال</sys:String>
+    <sys:String x:Key="Str.BtnDelete">✕</sys:String>
+    <sys:String x:Key="Str.ProfileName">نام پروفایل</sys:String>
+    <sys:String x:Key="Str.LteBandsHint">باندهای 4G (مثلاً 1,3,7 یا خالی = خودکار)</sys:String>
+    <sys:String x:Key="Str.NrBandsHint">باندهای 5G (مثلاً 78 یا خالی = خودکار)</sys:String>
+    <sys:String x:Key="Str.PciLockHint">قفل 4G EARFCN / PCI (اختیاری)</sys:String>
+    <sys:String x:Key="Str.NetMode">حالت شبکه</sys:String>
+    <sys:String x:Key="Str.IncludePciLock">ذخیره همراه با قفل PCI + EARFCN فعلی</sys:String>
+    <sys:String x:Key="Str.NoObserved">در حین استفاده روزمره، CellPilot بهترین باندها و دکل‌ها را اینجا ثبت و پیشنهاد می‌کند.</sys:String>
+    <sys:String x:Key="Str.LockStatus">وضعیت قفل فعلی مودم</sys:String>
+
+    <!-- Optimizer Wizard Window -->
+    <sys:String x:Key="Str.OptTitle">بهینه‌ساز هوشمند باند و PCI / EARFCN</sys:String>
+    <sys:String x:Key="Str.OptSubtitle">باندهای 4G/5G، ترکیب‌های تجمیع فرکانس (CA) و دکل‌های اطراف را با تست سرعت واقعی بررسی کرده و بهترین پروفایل‌ها را پیشنهاد می‌دهد. تنظیمات قبلی شما ذخیره شده و در صورت انصراف به صورت خودکار برگردانده می‌شود.</sys:String>
+    <sys:String x:Key="Str.OptTestIndividual">تست تک‌تک باندهای 4G LTE</sys:String>
+    <sys:String x:Key="Str.OptTestCa">ساخت و تست خودکار ترکیب‌های برتر تجمیع فرکانس (CA)</sys:String>
+    <sys:String x:Key="Str.OptTest5g">شامل کردن باندهای 5G NR</sys:String>
+    <sys:String x:Key="Str.OptScanCells">اسکن دکل‌های اطراف (PCI + EARFCN) و تست ۳ دکل برتر (+۳۰ ثانیه)</sys:String>
+    <sys:String x:Key="Str.OptDuration">مدت تست سرعت هر کاندیدا (ثانیه):</sys:String>
+    <sys:String x:Key="Str.OptStart">شروع بنچمارک هوشمند</sys:String>
+    <sys:String x:Key="Str.OptStop">توقف و بازگشت به حالت قبل</sys:String>
+    <sys:String x:Key="Str.OptClose">بستن</sys:String>
+    <sys:String x:Key="Str.OptResults">نتایج زنده بنچمارک</sys:String>
+    <sys:String x:Key="Str.OptSuggested">پروفایل‌های پیشنهادی</sys:String>
+    <sys:String x:Key="Str.OptWarning">نکته: در حین تغییر باند و تست، اینترنت مودم چند لحظه قطع و دوباره وصل می‌شود.</sys:String>
+
+    <!-- Signal Tab -->
+    <sys:String x:Key="Str.SecLte">اطلاعات سیگنال 4G LTE</sys:String>
+    <sys:String x:Key="Str.SecNr">اطلاعات سیگنال 5G NR</sys:String>
+    <sys:String x:Key="Str.SecConnection">اتصال و IP شبکه</sys:String>
+    <sys:String x:Key="Str.Band">باندها</sys:String>
+    <sys:String x:Key="Str.Bandwidth">پهنای باند</sys:String>
+    <sys:String x:Key="Str.CellId">شناسه سلول (Cell ID)</sys:String>
+    <sys:String x:Key="Str.EnbId">شناسه دکل (eNB ID)</sys:String>
+    <sys:String x:Key="Str.Freq">فرکانس (EARFCN)</sys:String>
+    <sys:String x:Key="Str.QamMcs">مدولاسیون QAM / MCS</sys:String>
+    <sys:String x:Key="Str.CqiRank">کیفیت CQI / Rank / BLER</sys:String>
+    <sys:String x:Key="Str.WanIp">آی‌پی اینترنت (WAN IP)</sys:String>
+    <sys:String x:Key="Str.Gateway">گیت‌وی (Gateway)</sys:String>
+    <sys:String x:Key="Str.Dns">سرورهای DNS</sys:String>
+    <sys:String x:Key="Str.Apn">نام APN</sys:String>
+    <sys:String x:Key="Str.DialTime">مدت اتصال دیتا</sys:String>
+    <sys:String x:Key="Str.Uptime">آپ‌تایم مودم</sys:String>
+    <sys:String x:Key="Str.Copied">کپی شد!</sys:String>
+    <sys:String x:Key="Str.NrInactive">سیگنال 5G NR در حال حاضر فعال نیست (حالت 4G)</sys:String>
+
+    <!-- Traffic Tab -->
+    <sys:String x:Key="Str.SecSpeed">سرعت لحظه‌ای و حداکثر</sys:String>
+    <sys:String x:Key="Str.SecUsage">حجم مصرفی</sys:String>
+    <sys:String x:Key="Str.SecPingStats">پینگ زنده (ICMP)</sys:String>
+    <sys:String x:Key="Str.CurrentDl">سرعت دانلود</sys:String>
+    <sys:String x:Key="Str.CurrentUl">سرعت آپلود</sys:String>
+    <sys:String x:Key="Str.PeakDl">بیشترین دانلود سشن</sys:String>
+    <sys:String x:Key="Str.PeakUl">بیشترین آپلود سشن</sys:String>
+    <sys:String x:Key="Str.SessionDl">دانلود این سشن</sys:String>
+    <sys:String x:Key="Str.SessionUl">آپلود این سشن</sys:String>
+    <sys:String x:Key="Str.MonthlyTotal">کل مصرف ماهانه</sys:String>
+    <sys:String x:Key="Str.PingCurrent">فعلی</sys:String>
+    <sys:String x:Key="Str.PingMin">کمترین</sys:String>
+    <sys:String x:Key="Str.PingAvg">میانگین</sys:String>
+
+    <!-- Devices Tab -->
+    <sys:String x:Key="Str.DevicesHeader">دستگاه‌های متصل</sys:String>
+    <sys:String x:Key="Str.NoDevices">هیچ دستگاه متصلی ثبت نشده است.</sys:String>
+    <sys:String x:Key="Str.Wifi24">وای‌فای 2.4G</sys:String>
+    <sys:String x:Key="Str.Wifi5">وای‌فای 5G</sys:String>
+    <sys:String x:Key="Str.BtnBlock">قطع اینترنت</sys:String>
+    <sys:String x:Key="Str.BtnUnblock">وصل اینترنت</sys:String>
+    <sys:String x:Key="Str.BlockedBadge">مسدود</sys:String>
+
+    <!-- SMS Tab -->
+    <sys:String x:Key="Str.SmsHeader">صندوق پیامک‌ها</sys:String>
+    <sys:String x:Key="Str.NoSms">صندوق پیامک خالی است.</sys:String>
+    <sys:String x:Key="Str.Unread">خوانده‌نشده</sys:String>
+    <sys:String x:Key="Str.Total">کل</sys:String>
+    <sys:String x:Key="Str.NewSmsTitle">پیامک جدید روی مودم</sys:String>
+
+    <!-- System Tab -->
+    <sys:String x:Key="Str.SecHardware">سلامت سخت‌افزار</sys:String>
+    <sys:String x:Key="Str.SecDeviceInfo">مشخصات دستگاه</sys:String>
+    <sys:String x:Key="Str.Temperature">دمای مودم</sys:String>
+    <sys:String x:Key="Str.Memory">مصرف حافظه RAM</sys:String>
+    <sys:String x:Key="Str.Flash">حافظه فلش</sys:String>
+    <sys:String x:Key="Str.CpuLoad">بار پردازنده (CPU Load)</sys:String>
+    <sys:String x:Key="Str.Model">مدل</sys:String>
+    <sys:String x:Key="Str.HwVersion">نسخه سخت‌افزار</sys:String>
+    <sys:String x:Key="Str.FwVersion">نسخه فریمور</sys:String>
+    <sys:String x:Key="Str.ModemModule">ماژول سلولی</sys:String>
+    <sys:String x:Key="Str.OsVersion">سیستم‌عامل</sys:String>
+
+    <!-- Settings Tab -->
+    <sys:String x:Key="Str.SecModemConn">اتصال به مودم</sys:String>
+    <sys:String x:Key="Str.SecSpeedtest">سرور تست سرعت بنچمارک</sys:String>
+    <sys:String x:Key="Str.SpeedDlUrl">آدرس تست دانلود (Download URL)</sys:String>
+    <sys:String x:Key="Str.SpeedUlUrl">آدرس تست آپلود (Upload URL)</sys:String>
+    <sys:String x:Key="Str.SecAppearance">ظاهر و زبان</sys:String>
+    <sys:String x:Key="Str.SecTaskbar">کپسول تسک‌بار و چیدمان</sys:String>
+    <sys:String x:Key="Str.TaskbarLayoutHint">گزینه‌های نمایشی در کپسول تسک‌بار ویندوز ۱۱ را انتخاب و ترتیب آن‌ها را تنظیم کنید (بالا = چپ):</sys:String>
+    <sys:String x:Key="Str.BtnResetDefault">بازگردانی پیش‌فرض</sys:String>
+    <sys:String x:Key="Str.SecBehavior">بروزرسانی و رفتار ویجت</sys:String>
+    <sys:String x:Key="Str.Language">زبان برنامه</sys:String>
+    <sys:String x:Key="Str.Theme">پوسته (تم)</sys:String>
+    <sys:String x:Key="Str.EnableBlur">تار کردن پس‌زمینه (Blur)</sys:String>
+    <sys:String x:Key="Str.SurfaceOpacity">شفافیت پنجره</sys:String>
+    <sys:String x:Key="Str.FastPoll">بازه بروزرسانی (ثانیه)</sys:String>
+    <sys:String x:Key="Str.PingHost">آدرس پینگ</sys:String>
+    <sys:String x:Key="Str.AlwaysOnTop">همیشه روی پنجره‌ها (Always on Top)</sys:String>
+    <sys:String x:Key="Str.LockPosition">قفل کردن موقعیت ویجت</sys:String>
+    <sys:String x:Key="Str.StartWithWindows">اجرای خودکار با بالا آمدن ویندوز</sys:String>
+    <sys:String x:Key="Str.NotifySms">نوتیفیکیشن هنگام دریافت پیامک جدید</sys:String>
+    <sys:String x:Key="Str.NotifyDisconnect">نوتیفیکیشن هنگام قطع/وصل اتصال</sys:String>
+    <sys:String x:Key="Str.SaveSettings">ذخیره و اتصال مجدد</sys:String>
+    <sys:String x:Key="Str.SavedOk">تنظیمات ذخیره شد!</sys:String>
+    <sys:String x:Key="Str.ConfigFile">فایل تنظیمات (ذخیره خودکار)</sys:String>
+    <sys:String x:Key="Str.OpenConfigFile">باز کردن فایل تنظیمات</sys:String>
+
+    <!-- About Section -->
+    <sys:String x:Key="Str.SecAbout">درباره برنامه (About)</sys:String>
+    <sys:String x:Key="Str.Version">نسخه برنامه</sys:String>
+    <sys:String x:Key="Str.Author">توسعه‌دهنده</sys:String>
+    <sys:String x:Key="Str.AuthorFullName">سینا حردانی (Sina Hardani)</sys:String>
+    <sys:String x:Key="Str.Email">ایمیل تماس</sys:String>
+    <sys:String x:Key="Str.TipEmail">برای ارسال ایمیل کلیک کنید</sys:String>
+</ResourceDictionary>

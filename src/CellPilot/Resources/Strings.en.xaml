@@ -1,0 +1,195 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Typography (English: crisp embedded Inter) -->
+    <FontFamily x:Key="AppFontFamily">pack://application:,,,/Assets/Fonts/#Inter, Segoe UI Variable Text, Segoe UI</FontFamily>
+
+    <!-- App & Header -->
+    <sys:String x:Key="Str.AppTitle">CellPilot</sys:String>
+    <sys:String x:Key="Str.Connecting">Connecting...</sys:String>
+    <sys:String x:Key="Str.Online">Online</sys:String>
+    <sys:String x:Key="Str.Offline">Offline</sys:String>
+    <sys:String x:Key="Str.SessionConflict">Browser Active</sys:String>
+    <sys:String x:Key="Str.Paused">Paused</sys:String>
+
+    <!-- Setup Dialog -->
+    <sys:String x:Key="Str.SetupTitle">Connect Your Modem</sys:String>
+    <sys:String x:Key="Str.SetupSubtitle">Select your modem driver and enter its IP address and admin credentials.</sys:String>
+    <sys:String x:Key="Str.ModemProvider">Modem Model / Driver</sys:String>
+    <sys:String x:Key="Str.ModemIp">Modem IP Address</sys:String>
+    <sys:String x:Key="Str.Username">Username</sys:String>
+    <sys:String x:Key="Str.Password">Password</sys:String>
+    <sys:String x:Key="Str.TestConnection">Test Connection</sys:String>
+    <sys:String x:Key="Str.SaveAndConnect">Save &amp; Connect</sys:String>
+    <sys:String x:Key="Str.Cancel">Cancel</sys:String>
+    <sys:String x:Key="Str.Testing">Testing connection...</sys:String>
+    <sys:String x:Key="Str.ConnectedDetected">Connected! Detected:</sys:String>
+
+    <!-- Compact Card -->
+    <sys:String x:Key="Str.Download">Download</sys:String>
+    <sys:String x:Key="Str.Upload">Upload</sys:String>
+    <sys:String x:Key="Str.Ping">Ping</sys:String>
+    <sys:String x:Key="Str.Signal">Signal</sys:String>
+    <sys:String x:Key="Str.Devices">Devices</sys:String>
+    <sys:String x:Key="Str.Sms">SMS</sys:String>
+    <sys:String x:Key="Str.Temp">Temp</sys:String>
+    <sys:String x:Key="Str.Monthly">Month</sys:String>
+    <sys:String x:Key="Str.ActiveProfile">Profile</sys:String>
+    <sys:String x:Key="Str.ApplyingProfile">Applying profile to modem...</sys:String>
+    <sys:String x:Key="Str.ProfileApplied">Profile applied!</sys:String>
+
+    <!-- Tooltips -->
+    <sys:String x:Key="Str.TipPin">Always on Top</sys:String>
+    <sys:String x:Key="Str.TipRefresh">Refresh Now</sys:String>
+    <sys:String x:Key="Str.TipExpand">Expand / Collapse Details</sys:String>
+    <sys:String x:Key="Str.TipMinimizeTray">Hide to System Tray</sys:String>
+    <sys:String x:Key="Str.TipMiniMode">Toggle Dynamic Island Mini Mode</sys:String>
+    <sys:String x:Key="Str.TipTaskbarMode">Dock Pill on Windows 11 Taskbar</sys:String>
+    <sys:String x:Key="Str.TaskbarMode">Taskbar Pill Mode (Left of Taskbar)</sys:String>
+    <sys:String x:Key="Str.TipLockCompact">Pin Compact Card (Disable Auto-Collapse)</sys:String>
+    <sys:String x:Key="Str.TipCopyIp">Click to copy WAN IP</sys:String>
+    <sys:String x:Key="Str.TipOptimize">Auto-Find Best Bands &amp; PCI</sys:String>
+
+    <!-- Tabs -->
+    <sys:String x:Key="Str.TabProfiles">Profiles</sys:String>
+    <sys:String x:Key="Str.TabSignal">Signal</sys:String>
+    <sys:String x:Key="Str.TabTraffic">Traffic</sys:String>
+    <sys:String x:Key="Str.TabDevices">Devices</sys:String>
+    <sys:String x:Key="Str.TabSms">SMS</sys:String>
+    <sys:String x:Key="Str.TabSystem">System</sys:String>
+    <sys:String x:Key="Str.TabSettings">Settings</sys:String>
+
+    <!-- Profiles & Optimizer Tab -->
+    <sys:String x:Key="Str.SecSavedProfiles">Saved Radio Profiles</sys:String>
+    <sys:String x:Key="Str.SecCreateProfile">Save Current / Custom Profile</sys:String>
+    <sys:String x:Key="Str.SecObserved">Top Observed Combos (Passive Learning)</sys:String>
+    <sys:String x:Key="Str.BtnAutoOptimize">✨ Auto-Find Best Bands &amp; PCI</sys:String>
+    <sys:String x:Key="Str.BtnSaveCurrent">💾 Save Current Modem State</sys:String>
+    <sys:String x:Key="Str.BtnSaveCustom">Save Custom Profile</sys:String>
+    <sys:String x:Key="Str.BtnApply">Apply</sys:String>
+    <sys:String x:Key="Str.BtnSave">Save</sys:String>
+    <sys:String x:Key="Str.BtnSaveApply">Save &amp; Apply</sys:String>
+    <sys:String x:Key="Str.BtnDelete">✕</sys:String>
+    <sys:String x:Key="Str.ProfileName">Profile Name</sys:String>
+    <sys:String x:Key="Str.LteBandsHint">4G Bands (e.g. 1,3,7 or empty = Auto)</sys:String>
+    <sys:String x:Key="Str.NrBandsHint">5G Bands (e.g. 78 or empty = Auto)</sys:String>
+    <sys:String x:Key="Str.PciLockHint">4G EARFCN / PCI (optional)</sys:String>
+    <sys:String x:Key="Str.NetMode">Network Mode</sys:String>
+    <sys:String x:Key="Str.IncludePciLock">Include current PCI + EARFCN lock</sys:String>
+    <sys:String x:Key="Str.NoObserved">Keep using your connection — CellPilot automatically learns top-performing bands &amp; cells here.</sys:String>
+    <sys:String x:Key="Str.LockStatus">Current Modem Locks</sys:String>
+
+    <!-- Optimizer Wizard Window -->
+    <sys:String x:Key="Str.OptTitle">Smart RF Band &amp; PCI Optimizer</sys:String>
+    <sys:String x:Key="Str.OptSubtitle">Automatically tests Bands, Carrier Aggregation combos, and nearby PCI/EARFCN cells with real speed tests, then recommends the best profiles. Your previous modem settings are backed up and restored automatically on cancel.</sys:String>
+    <sys:String x:Key="Str.OptTestIndividual">Test individual 4G LTE bands</sys:String>
+    <sys:String x:Key="Str.OptTestCa">Auto-build &amp; test Top Carrier Aggregation (CA) combos</sys:String>
+    <sys:String x:Key="Str.OptTest5g">Include 5G NR bands</sys:String>
+    <sys:String x:Key="Str.OptScanCells">Scan nearby towers (PCI + EARFCN) and test top 3 cells (+30s)</sys:String>
+    <sys:String x:Key="Str.OptDuration">Speedtest per candidate (sec):</sys:String>
+    <sys:String x:Key="Str.OptStart">Start Auto-Benchmark</sys:String>
+    <sys:String x:Key="Str.OptStop">Stop &amp; Restore</sys:String>
+    <sys:String x:Key="Str.OptClose">Close</sys:String>
+    <sys:String x:Key="Str.OptResults">Live Benchmark Results</sys:String>
+    <sys:String x:Key="Str.OptSuggested">Recommended Profiles</sys:String>
+    <sys:String x:Key="Str.OptWarning">Note: Cellular internet briefly reconnects while switching bands during testing.</sys:String>
+
+    <!-- Signal Tab -->
+    <sys:String x:Key="Str.SecLte">4G LTE Signal</sys:String>
+    <sys:String x:Key="Str.SecNr">5G NR Signal</sys:String>
+    <sys:String x:Key="Str.SecConnection">WAN &amp; Connection</sys:String>
+    <sys:String x:Key="Str.Band">Bands</sys:String>
+    <sys:String x:Key="Str.Bandwidth">Bandwidth</sys:String>
+    <sys:String x:Key="Str.CellId">Cell ID</sys:String>
+    <sys:String x:Key="Str.EnbId">eNB ID</sys:String>
+    <sys:String x:Key="Str.Freq">EARFCN / Freq</sys:String>
+    <sys:String x:Key="Str.QamMcs">QAM / MCS</sys:String>
+    <sys:String x:Key="Str.CqiRank">CQI / Rank / BLER</sys:String>
+    <sys:String x:Key="Str.WanIp">WAN IP</sys:String>
+    <sys:String x:Key="Str.Gateway">Gateway</sys:String>
+    <sys:String x:Key="Str.Dns">DNS Servers</sys:String>
+    <sys:String x:Key="Str.Apn">APN</sys:String>
+    <sys:String x:Key="Str.DialTime">Session Time</sys:String>
+    <sys:String x:Key="Str.Uptime">Modem Uptime</sys:String>
+    <sys:String x:Key="Str.Copied">Copied!</sys:String>
+    <sys:String x:Key="Str.NrInactive">5G NR not active right now (4G mode)</sys:String>
+
+    <!-- Traffic Tab -->
+    <sys:String x:Key="Str.SecSpeed">Speed &amp; Peak</sys:String>
+    <sys:String x:Key="Str.SecUsage">Data Usage</sys:String>
+    <sys:String x:Key="Str.SecPingStats">Live Latency (ICMP)</sys:String>
+    <sys:String x:Key="Str.CurrentDl">Current DL</sys:String>
+    <sys:String x:Key="Str.CurrentUl">Current UL</sys:String>
+    <sys:String x:Key="Str.PeakDl">Session Peak DL</sys:String>
+    <sys:String x:Key="Str.PeakUl">Session Peak UL</sys:String>
+    <sys:String x:Key="Str.SessionDl">Session Downloaded</sys:String>
+    <sys:String x:Key="Str.SessionUl">Session Uploaded</sys:String>
+    <sys:String x:Key="Str.MonthlyTotal">Monthly Total</sys:String>
+    <sys:String x:Key="Str.PingCurrent">Current</sys:String>
+    <sys:String x:Key="Str.PingMin">Min</sys:String>
+    <sys:String x:Key="Str.PingAvg">Avg</sys:String>
+
+    <!-- Devices Tab -->
+    <sys:String x:Key="Str.DevicesHeader">Connected Clients</sys:String>
+    <sys:String x:Key="Str.NoDevices">No connected devices reported.</sys:String>
+    <sys:String x:Key="Str.Wifi24">Wi-Fi 2.4G</sys:String>
+    <sys:String x:Key="Str.Wifi5">Wi-Fi 5G</sys:String>
+    <sys:String x:Key="Str.BtnBlock">Block</sys:String>
+    <sys:String x:Key="Str.BtnUnblock">Unblock</sys:String>
+    <sys:String x:Key="Str.BlockedBadge">Blocked</sys:String>
+
+    <!-- SMS Tab -->
+    <sys:String x:Key="Str.SmsHeader">SMS Inbox</sys:String>
+    <sys:String x:Key="Str.NoSms">Inbox is empty.</sys:String>
+    <sys:String x:Key="Str.Unread">Unread</sys:String>
+    <sys:String x:Key="Str.Total">Total</sys:String>
+    <sys:String x:Key="Str.NewSmsTitle">New SMS on Modem</sys:String>
+
+    <!-- System Tab -->
+    <sys:String x:Key="Str.SecHardware">Hardware Health</sys:String>
+    <sys:String x:Key="Str.SecDeviceInfo">Device Information</sys:String>
+    <sys:String x:Key="Str.Temperature">Temperature</sys:String>
+    <sys:String x:Key="Str.Memory">RAM Usage</sys:String>
+    <sys:String x:Key="Str.Flash">Flash Storage</sys:String>
+    <sys:String x:Key="Str.CpuLoad">CPU Load (1/5/15m)</sys:String>
+    <sys:String x:Key="Str.Model">Model</sys:String>
+    <sys:String x:Key="Str.HwVersion">Hardware</sys:String>
+    <sys:String x:Key="Str.FwVersion">Firmware</sys:String>
+    <sys:String x:Key="Str.ModemModule">Cellular Module</sys:String>
+    <sys:String x:Key="Str.OsVersion">OS Kernel</sys:String>
+
+    <!-- Settings Tab -->
+    <sys:String x:Key="Str.SecModemConn">Modem Connection</sys:String>
+    <sys:String x:Key="Str.SecSpeedtest">Benchmark Speedtest Server</sys:String>
+    <sys:String x:Key="Str.SpeedDlUrl">Download Test URL</sys:String>
+    <sys:String x:Key="Str.SpeedUlUrl">Upload Test URL</sys:String>
+    <sys:String x:Key="Str.SecAppearance">Appearance &amp; Language</sys:String>
+    <sys:String x:Key="Str.SecTaskbar">Taskbar Pill &amp; Layout</sys:String>
+    <sys:String x:Key="Str.TaskbarLayoutHint">Choose which items appear in the Windows 11 taskbar pill and reorder them (top = left):</sys:String>
+    <sys:String x:Key="Str.BtnResetDefault">Reset Default</sys:String>
+    <sys:String x:Key="Str.SecBehavior">Polling &amp; Behavior</sys:String>
+    <sys:String x:Key="Str.Language">Language</sys:String>
+    <sys:String x:Key="Str.Theme">Theme</sys:String>
+    <sys:String x:Key="Str.EnableBlur">Background Blur</sys:String>
+    <sys:String x:Key="Str.SurfaceOpacity">Opacity</sys:String>
+    <sys:String x:Key="Str.FastPoll">Fast Refresh (sec)</sys:String>
+    <sys:String x:Key="Str.PingHost">Ping Host</sys:String>
+    <sys:String x:Key="Str.AlwaysOnTop">Always on Top</sys:String>
+    <sys:String x:Key="Str.LockPosition">Lock Widget Position</sys:String>
+    <sys:String x:Key="Str.StartWithWindows">Start with Windows</sys:String>
+    <sys:String x:Key="Str.NotifySms">Notify on New SMS</sys:String>
+    <sys:String x:Key="Str.NotifyDisconnect">Notify on Connection Change</sys:String>
+    <sys:String x:Key="Str.SaveSettings">Save &amp; Reconnect</sys:String>
+    <sys:String x:Key="Str.SavedOk">Settings saved!</sys:String>
+    <sys:String x:Key="Str.ConfigFile">Config File (Auto-Saved)</sys:String>
+    <sys:String x:Key="Str.OpenConfigFile">Open Config File</sys:String>
+
+    <!-- About Section -->
+    <sys:String x:Key="Str.SecAbout">About CellPilot</sys:String>
+    <sys:String x:Key="Str.Version">Version</sys:String>
+    <sys:String x:Key="Str.Author">Author</sys:String>
+    <sys:String x:Key="Str.AuthorFullName">Sina Hardani</sys:String>
+    <sys:String x:Key="Str.Email">Contact Email</sys:String>
+    <sys:String x:Key="Str.TipEmail">Click to open mail app</sys:String>
+</ResourceDictionary>

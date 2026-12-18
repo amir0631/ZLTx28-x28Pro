@@ -1,0 +1,62 @@
+<Window x:Class="CellPilot.Views.TaskbarPillWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:CellPilot.Controls"
+        xmlns:helpers="clr-namespace:CellPilot.Helpers"
+        Title="CellPilot Taskbar"
+        Height="36"
+        SizeToContent="Width"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        Topmost="True"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
+        FontFamily="{DynamicResource AppFontFamily}">
+
+    <Window.Resources>
+        <helpers:BoolToVisConverter x:Key="BoolToVis" />
+        <helpers:BoolToVisConverter x:Key="InvBoolToVis" Invert="True" />
+        <helpers:QualityToBrushConverter x:Key="QualityBrush" />
+        <helpers:HealthToBrushConverter x:Key="HealthBrush" />
+        <helpers:BarActiveToBrushConverter x:Key="BarBrush" />
+        <helpers:NetTypeToBadgeBrushConverter x:Key="NetBadgeBrush" />
+    </Window.Resources>
+
+    <!-- Material 3 Expressive Floating Taskbar Pill -->
+    <Border x:Name="PillBorder"
+            Height="36"
+            VerticalAlignment="Center"
+            CornerRadius="18"
+            BorderThickness="1"
+            Cursor="Hand"
+            MouseEnter="PillBorder_MouseEnter"
+            MouseLeave="PillBorder_MouseLeave"
+            MouseLeftButtonDown="PillBorder_MouseLeftButtonDown"
+            MouseLeftButtonUp="PillBorder_MouseLeftButtonUp"
+            MouseRightButtonUp="PillBorder_MouseRightButtonUp">
+
+        <StackPanel x:Name="PillHost"
+                    Orientation="Horizontal"
+                    FlowDirection="LeftToRight"
+                    VerticalAlignment="Center"
+                    Margin="12,0,11,0">
+
+            <!-- Fallback Spinner: only visible if user hid the Signal module while switching profile -->
+            <controls:SpinnerRing x:Name="FallbackSpinner"
+                                  Width="12"
+                                  Height="12"
+                                  VerticalAlignment="Center"
+                                  Margin="0,0,7,0"
+                                  Visibility="Collapsed" />
+
+            <!-- Dynamic customizable modules are attached & ordered here in code-behind -->
+            <StackPanel x:Name="ModulesPanel"
+                        Orientation="Horizontal"
+                        VerticalAlignment="Center" />
+        </StackPanel>
+    </Border>
+</Window>

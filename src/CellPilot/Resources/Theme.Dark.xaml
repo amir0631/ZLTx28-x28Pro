@@ -1,0 +1,53 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Material 3 Expressive Dark Tonal Surfaces -->
+    <SolidColorBrush x:Key="BgWindowBrush" Color="#FF1B1C22" />
+    <SolidColorBrush x:Key="BgCardBrush" Color="#FF282A33" />
+    <SolidColorBrush x:Key="BgCardRoseBrush" Color="#FF5A2938" />
+    <SolidColorBrush x:Key="BgSubtleBrush" Color="#FF22242C" />
+    <SolidColorBrush x:Key="BgHoverBrush" Color="#FF343744" />
+    <SolidColorBrush x:Key="BgInputBrush" Color="#FF24262F" />
+    <SolidColorBrush x:Key="BgPopupBrush" Color="#FF23252E" />
+
+    <!-- Soft Tonal Hairlines (elevation via tonal contrast, minimal borders) -->
+    <SolidColorBrush x:Key="BorderOuterBrush" Color="#1EFFFFFF" />
+    <SolidColorBrush x:Key="BorderSubtleBrush" Color="#18FFFFFF" />
+
+    <!-- Signature Material 3 Expressive Container Tokens -->
+    <SolidColorBrush x:Key="PrimaryContainerBrush" Color="#FFBDC6FF" />
+    <SolidColorBrush x:Key="OnPrimaryContainerBrush" Color="#FF192356" />
+    <SolidColorBrush x:Key="SecondaryContainerBrush" Color="#FFFFB3C1" />
+    <SolidColorBrush x:Key="OnSecondaryContainerBrush" Color="#FF4A1021" />
+    <SolidColorBrush x:Key="TertiaryContainerBrush" Color="#FF2B5932" />
+    <SolidColorBrush x:Key="OnTertiaryContainerBrush" Color="#FFC6F6CB" />
+    <SolidColorBrush x:Key="OnRoseCardBrush" Color="#FFFFDCE3" />
+    <SolidColorBrush x:Key="OnRoseCardSubtleBrush" Color="#CCFFDCE3" />
+
+    <!-- Primary Action Fill -->
+    <SolidColorBrush x:Key="PrimaryBtnBrush" Color="#FFBDC6FF" />
+
+    <!-- Typography -->
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#FFECEEF8" />
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#FFB4B8C9" />
+    <SolidColorBrush x:Key="TextMutedBrush" Color="#FF868B9E" />
+
+    <!-- Accents & Telemetry -->
+    <SolidColorBrush x:Key="AccentBrush" Color="#FFBDC6FF" />
+    <SolidColorBrush x:Key="AccentSoftBrush" Color="#26BDC6FF" />
+    <SolidColorBrush x:Key="DownloadBrush" Color="#FFBDC6FF" />
+    <SolidColorBrush x:Key="UploadBrush" Color="#FF8EE397" />
+
+    <!-- Semantic Health & Quality -->
+    <SolidColorBrush x:Key="GoodBrush" Color="#FF8EE397" />
+    <SolidColorBrush x:Key="FairBrush" Color="#FFF5C878" />
+    <SolidColorBrush x:Key="PoorBrush" Color="#FFFFB4AB" />
+    <SolidColorBrush x:Key="DangerSoftBrush" Color="#33FFB4AB" />
+    <SolidColorBrush x:Key="Badge5gBrush" Color="#FFC94A6A" />
+    <SolidColorBrush x:Key="Badge4gBrush" Color="#FF4B5CC4" />
+
+    <!-- Raw Chart & Elevation Colors -->
+    <Color x:Key="DownloadColor">#BDC6FF</Color>
+    <Color x:Key="UploadColor">#8EE397</Color>
+    <Color x:Key="ShadowColor">#BB000000</Color>
+</ResourceDictionary>

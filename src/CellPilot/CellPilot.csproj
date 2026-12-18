@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>CellPilot</AssemblyName>
+    <RootNamespace>CellPilot</RootNamespace>
+    <Version>0.8.16</Version>
+    <AssemblyVersion>0.8.16.0</AssemblyVersion>
+    <FileVersion>0.8.16.0</FileVersion>
+    <Product>CellPilot</Product>
+    <Authors>Sina Hardani</Authors>
+    <Company>Sina Hardani</Company>
+    <Copyright>Copyright (c) 2026 Sina Hardani</Copyright>
+    <Description>Material 3 Expressive Taskbar Pill, Desktop Widget, Live RF Monitor &amp; Smart Band/PCI/EARFCN Optimizer for 5G/4G CPE Modems</Description>
+    <ApplicationIcon>Assets\CellPilot.ico</ApplicationIcon>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\CellPilot.ico" />
+    <Resource Include="Assets\CellPilot.png" />
+    <Resource Include="Assets\Fonts\*.ttf" />
+  </ItemGroup>
+
+</Project>
